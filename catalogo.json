@@ -1,425 +1,62 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-26",
-  "comunidad": "Kehilá Eben HaEzer · Jóvenes",
-  "series": [
+  "appTitle": "Kehilá para los Jóvenes",
+  "congregation": "Kehilá Eben HaEzer",
+  "theme": "dorado-negro",
+  "updatedAt": "2026-12-28",
+  "titles": [
     {
-      "id": "bloques-3d",
-      "title": "Mundo Manga Sod · Edición Bloques 3D",
-      "shortTitle": "Edición Bloques 3D",
-      "lineTag": "Bloques 3D",
-      "audience": "Todas las edades",
-      "ageGroup": "todas",
-      "style": "Animación 3D estilo bloques brillantes a todo color",
-      "status": "Estreno Destacado 2026",
-      "featured": true,
-      "cover": "./assets/bloques3d.jpg",
-      "synopsis": "La sabiduría de Mundo Manga Sod cobra vida en un formato vibrante de bloques 3D para los jóvenes de Kehilá Eben HaEzer. Acompaña a Rabí Jhaim, Nejeyeh y su hermana Miriam mientras preparan la vasija interior para recibir la luz del Creador.",
-      "characters": [
-        "Rabí Jhaim (Maestro sabio · aura dorada)",
-        "Nejeyeh (16 años · aura cian)",
-        "Miriam (14 años, hermana de Nejeyeh · aura violeta)"
-      ],
-      "seasons": [
+      "id": "nardo-nejeyeh-t1",
+      "title": "Nardo y Nejeyeh: El Milagro de Rivká",
+      "shortBadge": "Serie · Tomo 1",
+      "category": "series",
+      "status": "available",
+      "year": "2026",
+      "audience": "Para toda la familia",
+      "durationLabel": "Historia completa continua",
+      "coverKey": "nardo_hero",
+      "description": "El abuelo entrega a Nejeyeh el shofar familiar antes de partir hacia la luz. Al hacerlo sonar aparece Nardo, y juntos cruzan un portal dorado del tiempo hasta Aram Naharáim para presenciar el milagro de nuestra matriarca Rivká.",
+      "parts": [
         {
-          "seasonNumber": 1,
-          "title": "Temporada 1 · Lanzamiento Bloques 3D",
-          "episodes": [
-            {
-              "id": "b3d-s1-e1",
-              "number": 1,
-              "title": "De Manga 2D a Bloques 3D (Lanzamiento)",
-              "description": "Transición cinematográfica desde el estilo carboncillo de Mundo Manga Sod hacia la nueva edición Bloques 3D.",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "b3d-e1-c1",
-                  "name": "Bloques3D_Lanzamiento_Clip1.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "Así nació Mundo Manga Sod, pero ahora la luz se transforma. Descubre la nueva edición Bloques 3D de Kehilá Eben HaEzer.",
-                  "duration": 10,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            },
-            {
-              "id": "b3d-s1-e2",
-              "number": 2,
-              "title": "¿Qué es la Cábala? · Página 1 Completa",
-              "description": "Tres videos individuales unidos en una sola secuencia fluida sin saltos ni pantalla de «Continuará».",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "b3d-e2-c1",
-                  "name": "Bloques3D_Pag1_Clip1.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "El universo visible es solo la corteza exterior. Buscar la luz sin preparar la vasija es quebrar el alma.",
-                  "duration": 10,
-                  "trimEnd": 2.0,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "b3d-e2-c2",
-                  "name": "Bloques3D_Pag1_Clip2.mp4",
-                  "speaker": "Nejeyeh y Miriam",
-                  "subtitle": "Nejeyeh: «¿Qué busca realmente el intelecto cuando intenta descifrar el infinito, hermana?» · Miriam: «No es magia, hermano. Es anatomía espiritual.»",
-                  "duration": 10,
-                  "trimEnd": 2.0,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "b3d-e2-c3",
-                  "name": "Bloques3D_Pag1_Clip3.mp4",
-                  "speaker": "Rabí Jhaim",
-                  "subtitle": "La Cábala es el mapa. Pero el territorio que deben conquistar es su propio deseo. Hoy comenzamos a construir el Kli.",
-                  "duration": 10,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            }
-          ]
+          "id": "v1",
+          "label": "Video número 1",
+          "title": "El Shofar del Abuelo y el Encuentro con Nardo",
+          "videoUrl": "./video1.mp4",
+          "thumbKey": "clavito"
+        },
+        {
+          "id": "v2",
+          "label": "Video número 2",
+          "title": "El Milagro de Rivká en Aram Naharáim",
+          "videoUrl": "./video2.mp4",
+          "thumbKey": "nardo_hero"
         }
       ]
     },
     {
-      "id": "nardo-nejeyeh",
-      "title": "Nardo y Nejeyeh · Viajando por el Tiempo",
-      "shortTitle": "Nardo y Nejeyeh 3D",
-      "lineTag": "Nardo y Nejeyeh",
-      "audience": "8 a 12 años",
-      "ageGroup": "infantil",
-      "style": "Render 3D cinematográfico en hora dorada",
-      "status": "Master 7 videos ensamblado",
-      "featured": true,
-      "cover": "./assets/nardo.jpg",
-      "synopsis": "Nardo, un majestuoso felino cósmico con cola de cinta dorada luminosa, acompaña al pequeño Nejeyeh a través de arcos temporales para vivir los relatos de la Torá en 3D cinematográfico.",
-      "characters": [
-        "Nardo (Felino cósmico · ojos ámbar oro)",
-        "Nejeyeh niño (8 a 10 años · shofar dorado)"
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Temporada 1 · Viajes Bíblicos",
-          "episodes": [
-            {
-              "id": "nar-s1-e1",
-              "number": 1,
-              "title": "El Milagro de Rivká (Master 7 Videos)",
-              "description": "Episodio completo ensamblado en Aram Naharáyim sin saltos ni cortes de «Continuará».",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "nar-e1-c1",
-                  "name": "Nardo_Rivka_Clip1.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "Un arco dorado del tiempo se abre sobre el desierto de Aram Naharáyim al atardecer.",
-                  "duration": 10,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "nar-e1-c2",
-                  "name": "Nardo_Rivka_Clip2.mp4",
-                  "speaker": "Nejeyeh",
-                  "subtitle": "¡Mira, Nardo! El pozo de agua brilla con una luz distinta. Algo grande está por suceder.",
-                  "duration": 10,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "nar-e1-c3",
-                  "name": "Nardo_Rivka_Clip3.mp4",
-                  "speaker": "Nardo",
-                  "subtitle": "Observa con atención, pequeño Nejeyeh: la verdadera grandeza se revela en la bondad silenciosa.",
-                  "duration": 10,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "nar-e1-c4",
-                  "name": "Nardo_Rivka_Clip4.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "Rivká se acerca con su cántaro, y el agua asciende milagrosamente hacia ella por voluntad del Eterno.",
-                  "duration": 12,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            },
-            {
-              "id": "nar-s1-e2",
-              "number": 2,
-              "title": "El Arca de Noaj",
-              "description": "Nardo y Nejeyeh recorren las cubiertas del Arca para descubrir el cuidado de toda la creación.",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "nar-e2-c1",
-                  "name": "Nardo_Arca_Clip1.mp4",
-                  "speaker": "Nardo",
-                  "subtitle": "Cada criatura tiene un propósito en el diseño del Creador. Entremos al Arca antes de la lluvia.",
-                  "duration": 10,
-                  "trimEnd": 2.0,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "nar-e2-c2",
-                  "name": "Nardo_Arca_Clip2.mp4",
-                  "speaker": "Nejeyeh",
-                  "subtitle": "Cuando protegemos a los demás, también fortalecemos nuestra propia familia.",
-                  "duration": 10,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "id": "nardo-nejeyeh-t2",
+      "title": "Nardo y Nejeyeh: Tomo 2",
+      "shortBadge": "Serie · Próximamente",
+      "category": "proximos",
+      "status": "coming_soon",
+      "year": "2026",
+      "audience": "Para toda la familia",
+      "durationLabel": "Próximo estreno",
+      "coverKey": "portal",
+      "description": "Una nueva aventura de Nardo y Nejeyeh viajando en el tiempo por las enseñanzas de la Torá. Se activará automáticamente en cuanto subas los nuevos videos al catálogo.",
+      "parts": []
     },
     {
-      "id": "mundo-sod",
-      "title": "Mundo Manga Sod · ¿Qué es la Cábala?",
-      "shortTitle": "Mundo Manga Sod",
-      "lineTag": "Mundo Sod",
-      "audience": "Todas las edades",
-      "ageGroup": "jovenes",
-      "style": "Monocromo carboncillo 3D con auras pastel y cosmos",
-      "status": "Tomo 1 en producción (22 páginas)",
-      "featured": true,
-      "cover": "./assets/sod.jpg",
-      "synopsis": "En ruinas ancestrales bajo un cosmos estrellado con letras hebreas suspendidas, Rabí Jhaim guía a Nejeyeh y su hermana Miriam a construir su vasija interior (Kli) y superar las sombras de Sithrahara.",
-      "characters": [
-        "Rabí Jhaim (72 años)",
-        "Rabí Amram (32 años)",
-        "Nejeyeh (16 años)",
-        "Miriam (14 años, hermana)",
-        "Sithrahara"
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Temporada 1 · Tomo 1: ¿Qué es la Cábala?",
-          "episodes": [
-            {
-              "id": "sod-s1-e1",
-              "number": 1,
-              "title": "La Vasija Kli y el Cosmos (Pág. 1)",
-              "description": "Secuencia continua de 4 videos: cosmos, diálogo fraternal de Nejeyeh y Miriam, y enseñanza de Rabí Jhaim.",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "sod-e1-c1",
-                  "name": "Sod_Pag1_Clip1.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "El universo visible es solo la corteza exterior. Buscar la luz sin preparar la vasija es quebrar el alma.",
-                  "duration": 9,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "sod-e1-c2",
-                  "name": "Sod_Pag1_Clip2.mp4",
-                  "speaker": "Nejeyeh",
-                  "subtitle": "¿Qué busca realmente el intelecto cuando intenta descifrar el infinito, hermana?",
-                  "duration": 8,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "sod-e1-c3",
-                  "name": "Sod_Pag1_Clip3.mp4",
-                  "speaker": "Miriam",
-                  "subtitle": "No es magia, hermano. Es anatomía espiritual.",
-                  "duration": 8,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "sod-e1-c4",
-                  "name": "Sod_Pag1_Clip4.mp4",
-                  "speaker": "Rabí Jhaim",
-                  "subtitle": "La Cábala es el mapa. Pero el territorio que deben conquistar es su propio deseo. Hoy comenzamos a construir el Kli.",
-                  "duration": 10,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mundo-pardes",
-      "title": "Mundo Manga Pardés · La Yeshivá",
-      "shortTitle": "Mundo Manga Pardés",
-      "lineTag": "Mundo Pardés",
-      "audience": "Todas las edades",
-      "ageGroup": "todas",
-      "style": "100 % color cálido, piedra de Jerusalén y luz dorada",
-      "status": "Bienvenida juvenil producida",
-      "featured": false,
-      "cover": "./assets/pardes.jpg",
-      "synopsis": "En una luminosa Yeshivá de piedra de Jerusalén, Rabí Amram debate en Javrutá con Nejeyeh y su hermana Miriam sobre cómo el estudio de Torá eleva el deseo y da claridad diaria.",
-      "characters": [
-        "Rabí Amram (32 años)",
-        "Nejeyeh (16 años)",
-        "Miriam (14 años, hermana)"
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Temporada 1 · Debates en la Yeshivá",
-          "episodes": [
-            {
-              "id": "par-s1-e1",
-              "number": 1,
-              "title": "El Deseo que se Eleva (Págs. 5 a 7)",
-              "description": "Rabí Amram explica cómo transformar el impulso en luz a través de los niveles del Pardés.",
-              "transitionSec": 0.4,
-              "clips": [
-                {
-                  "id": "par-e1-c1",
-                  "name": "Pardes_Deseo_Clip1.mp4",
-                  "speaker": "Rabí Amram",
-                  "subtitle": "La Torá y los sabios nos enseñan que el deseo no se destruye, discípulos míos... se eleva.",
-                  "duration": 10,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "par-e1-c2",
-                  "name": "Pardes_Deseo_Clip2.mp4",
-                  "speaker": "Nejeyeh",
-                  "subtitle": "Así la vasija no se quiebra con el ego... se ensancha para dar.",
-                  "duration": 8,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mundo-accion",
-      "title": "Mundo Manga de Acción · Ciudad y Colegio",
-      "shortTitle": "Mundo Acción",
-      "lineTag": "Mundo Acción",
-      "audience": "Jóvenes",
-      "ageGroup": "jovenes",
-      "style": "Shonen urbano moderno a todo color y alta energía",
-      "status": "Video número 1 completado · Tomo 1 HD",
-      "featured": false,
-      "cover": "./assets/accion.jpg",
-      "synopsis": "La verdadera prueba está en el ruido del colegio, las canchas y la ciudad. Nejeyeh y su hermana Miriam enfrentan retos juveniles cotidianos con rectitud y dominio propio.",
-      "characters": [
-        "Nejeyeh (16 años)",
-        "Miriam (14 años, hermana)",
-        "Sithrahara encubierto"
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Temporada 1 · Retos en la Ciudad",
-          "episodes": [
-            {
-              "id": "acc-s1-e1",
-              "number": 1,
-              "title": "La Prueba en el Ruido del Mundo (Pág. 1)",
-              "description": "Diálogo dinámico entre Nejeyeh y Miriam sobre frenar el impulso y canalizar la luz.",
-              "transitionSec": 0.35,
-              "clips": [
-                {
-                  "id": "acc-e1-c1",
-                  "name": "Accion_Pag1_Clip1.mp4",
-                  "speaker": "Narrador",
-                  "subtitle": "La teoría es perfecta en el silencio del estudio. Pero la verdadera prueba está en el ruido del mundo.",
-                  "duration": 9,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "acc-e1-c2",
-                  "name": "Accion_Pag1_Clip2.mp4",
-                  "speaker": "Miriam",
-                  "subtitle": "Aplica el freno, hermano. Si reaccionas impulsivamente, rompes la vasija.",
-                  "duration": 9,
-                  "trimEnd": 1.5,
-                  "hasContinuara": true,
-                  "videoUrl": null
-                },
-                {
-                  "id": "acc-e1-c3",
-                  "name": "Accion_Pag1_Clip3.mp4",
-                  "speaker": "Nejeyeh",
-                  "subtitle": "No. Recibir no es acaparar. Recibir es canalizar. Mi acción dictará mi luz.",
-                  "duration": 10,
-                  "trimEnd": 0,
-                  "hasContinuara": false,
-                  "videoUrl": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "promos": [
-    {
-      "id": "promo-vecindad",
-      "title": "La Vecindad de Eben HaEzer",
-      "tag": "Comedia Juvenil · Nueva Línea",
-      "eta": "En preproducción",
-      "cover": "./assets/accion.jpg",
-      "synopsis": "Humor sano, situaciones cotidianas y enseñanzas de Parashat Bereshit para los jóvenes de Kehilá Eben HaEzer."
-    },
-    {
-      "id": "promo-miketz",
-      "title": "Especial Parashat Miketz (13 Páginas)",
-      "tag": "Cruce Universo Manga + Nardo",
-      "eta": "Guion verificado",
-      "cover": "./assets/nardo.jpg",
-      "synopsis": "Los sueños, la interpretación y el ascenso de Yosef adaptados en doble edición especial."
-    },
-    {
-      "id": "promo-vayigash",
-      "title": "Parashat Vayigash · Nardo y Nejeyeh",
-      "tag": "Aventura 3D · 8 a 12 años",
-      "eta": "En fila de animación",
-      "cover": "./assets/pardes.jpg",
-      "synopsis": "El reencuentro más emotivo de los hermanos contado con la magia 3D de Nardo y el pequeño Nejeyeh."
-    },
-    {
-      "id": "promo-einsof",
-      "title": "¿Qué es el Ein Sof? · Trilogía Especial",
-      "tag": "Edición Especial · 3 Mundos",
-      "eta": "Próximamente",
-      "cover": "./assets/sod.jpg",
-      "synopsis": "Un episodio especial que conecta Mundo Sod, Mundo Pardés y Mundo Acción."
+      "id": "cine-kehila-especial",
+      "title": "Películas y Especiales de la Kehilá",
+      "shortBadge": "Películas · Próximamente",
+      "category": "peliculas",
+      "status": "coming_soon",
+      "year": "2026",
+      "audience": "Jóvenes y familia",
+      "durationLabel": "Catálogo abierto",
+      "coverKey": "clavito",
+      "description": "Espacio listo para estrenar películas completas, especiales de festividades y nuevas series animadas de Kehilá para los Jóvenes.",
+      "parts": []
     }
   ]
 }
