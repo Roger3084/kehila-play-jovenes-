@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "updatedAt": "2026-12-26",
-  "comunidad": "Jóvenes de La Guaira · Kehilá Eben HaEzer",
+  "comunidad": "Kehilá Eben HaEzer · Jóvenes",
   "series": [
     {
       "id": "bloques-3d",
@@ -14,7 +14,7 @@
       "status": "Estreno Destacado 2026",
       "featured": true,
       "cover": "./assets/bloques3d.jpg",
-      "synopsis": "La sabiduría de Mundo Manga Sod cobra vida en un formato vibrante de bloques 3D para los Jóvenes de La Guaira y toda la Kehilá. Acompaña a Rabí Jhaim, Nejeyeh y su hermana Miriam mientras preparan la vasija interior para recibir la luz del Creador.",
+      "synopsis": "La sabiduría de Mundo Manga Sod cobra vida en un formato vibrante de bloques 3D para los jóvenes de Kehilá Eben HaEzer. Acompaña a Rabí Jhaim, Nejeyeh y su hermana Miriam mientras preparan la vasija interior para recibir la luz del Creador.",
       "characters": [
         "Rabí Jhaim (Maestro sabio · aura dorada)",
         "Nejeyeh (16 años · aura cian)",
@@ -48,7 +48,7 @@
               "id": "b3d-s1-e2",
               "number": 2,
               "title": "¿Qué es la Cábala? · Página 1 Completa",
-              "description": "Tres clips individuales unidos en una sola secuencia fluida sin saltos ni pantalla de «Continuará».",
+              "description": "Tres videos individuales unidos en una sola secuencia fluida sin saltos ni pantalla de «Continuará».",
               "transitionSec": 0.4,
               "clips": [
                 {
@@ -95,7 +95,7 @@
       "audience": "8 a 12 años",
       "ageGroup": "infantil",
       "style": "Render 3D cinematográfico en hora dorada",
-      "status": "Master 7 clips ensamblado",
+      "status": "Master 7 videos ensamblado",
       "featured": true,
       "cover": "./assets/nardo.jpg",
       "synopsis": "Nardo, un majestuoso felino cósmico con cola de cinta dorada luminosa, acompaña al pequeño Nejeyeh a través de arcos temporales para vivir los relatos de la Torá en 3D cinematográfico.",
@@ -111,7 +111,7 @@
             {
               "id": "nar-s1-e1",
               "number": 1,
-              "title": "El Milagro de Rivká (Master 7 Clips)",
+              "title": "El Milagro de Rivká (Master 7 Videos)",
               "description": "Episodio completo ensamblado en Aram Naharáyim sin saltos ni cortes de «Continuará».",
               "transitionSec": 0.4,
               "clips": [
@@ -218,7 +218,7 @@
               "id": "sod-s1-e1",
               "number": 1,
               "title": "La Vasija Kli y el Cosmos (Pág. 1)",
-              "description": "Secuencia continua de 4 clips: cosmos, diálogo fraternal de Nejeyeh y Miriam, y enseñanza de Rabí Jhaim.",
+              "description": "Secuencia continua de 4 videos: cosmos, diálogo fraternal de Nejeyeh y Miriam, y enseñanza de Rabí Jhaim.",
               "transitionSec": 0.4,
               "clips": [
                 {
@@ -330,7 +330,7 @@
       "audience": "Jóvenes",
       "ageGroup": "jovenes",
       "style": "Shonen urbano moderno a todo color y alta energía",
-      "status": "Clip 1 completado · Tomo 1 HD",
+      "status": "Video número 1 completado · Tomo 1 HD",
       "featured": false,
       "cover": "./assets/accion.jpg",
       "synopsis": "La verdadera prueba está en el ruido del colegio, las canchas y la ciudad. Nejeyeh y su hermana Miriam enfrentan retos juveniles cotidianos con rectitud y dominio propio.",
@@ -395,7 +395,7 @@
       "tag": "Comedia Juvenil · Nueva Línea",
       "eta": "En preproducción",
       "cover": "./assets/accion.jpg",
-      "synopsis": "Humor sano, situaciones cotidianas y enseñanzas de Parashat Bereshit para los Jóvenes de La Guaira y toda la Kehilá."
+      "synopsis": "Humor sano, situaciones cotidianas y enseñanzas de Parashat Bereshit para los jóvenes de Kehilá Eben HaEzer."
     },
     {
       "id": "promo-miketz",
