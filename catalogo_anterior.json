@@ -1,0 +1,62 @@
+{
+  "appTitle": "Kehilá para los Jóvenes",
+  "congregation": "Kehilá Eben HaEzer",
+  "theme": "dorado-negro",
+  "updatedAt": "2026-12-28",
+  "titles": [
+    {
+      "id": "nardo-nejeyeh-t1",
+      "title": "Nardo y Nejeyeh: El Milagro de Rivká",
+      "shortBadge": "Serie · Tomo 1",
+      "category": "series",
+      "status": "available",
+      "year": "2026",
+      "audience": "Para toda la familia",
+      "durationLabel": "Historia completa continua",
+      "coverKey": "nardo_hero",
+      "description": "El abuelo entrega a Nejeyeh el shofar familiar antes de partir hacia la luz. Al hacerlo sonar aparece Nardo, y juntos cruzan un portal dorado del tiempo hasta Aram Naharáim para presenciar el milagro de nuestra matriarca Rivká.",
+      "parts": [
+        {
+          "id": "v1",
+          "label": "Video número 1",
+          "title": "El Shofar del Abuelo y el Encuentro con Nardo",
+          "videoUrl": "./video1.mp4",
+          "thumbKey": "clavito"
+        },
+        {
+          "id": "v2",
+          "label": "Video número 2",
+          "title": "El Milagro de Rivká en Aram Naharáim",
+          "videoUrl": "./video2.mp4",
+          "thumbKey": "nardo_hero"
+        }
+      ]
+    },
+    {
+      "id": "nardo-nejeyeh-t2",
+      "title": "Nardo y Nejeyeh: Tomo 2",
+      "shortBadge": "Serie · Próximamente",
+      "category": "proximos",
+      "status": "coming_soon",
+      "year": "2026",
+      "audience": "Para toda la familia",
+      "durationLabel": "Próximo estreno",
+      "coverKey": "portal",
+      "description": "Una nueva aventura de Nardo y Nejeyeh viajando en el tiempo por las enseñanzas de la Torá. Se activará automáticamente en cuanto subas los nuevos videos al catálogo.",
+      "parts": []
+    },
+    {
+      "id": "cine-kehila-especial",
+      "title": "Películas y Especiales de la Kehilá",
+      "shortBadge": "Películas · Próximamente",
+      "category": "peliculas",
+      "status": "coming_soon",
+      "year": "2026",
+      "audience": "Jóvenes y familia",
+      "durationLabel": "Catálogo abierto",
+      "coverKey": "clavito",
+      "description": "Espacio listo para estrenar películas completas, especiales de festividades y nuevas series animadas de Kehilá para los Jóvenes.",
+      "parts": []
+    }
+  ]
+}

@@ -12,23 +12,16 @@
       "status": "available",
       "year": "2026",
       "audience": "Para toda la familia",
-      "durationLabel": "Historia completa continua",
+      "durationLabel": "2:08 · Historia completa",
       "coverKey": "nardo_hero",
       "description": "El abuelo entrega a Nejeyeh el shofar familiar antes de partir hacia la luz. Al hacerlo sonar aparece Nardo, y juntos cruzan un portal dorado del tiempo hasta Aram Naharáim para presenciar el milagro de nuestra matriarca Rivká.",
       "parts": [
         {
           "id": "v1",
           "label": "Video número 1",
-          "title": "El Shofar del Abuelo y el Encuentro con Nardo",
+          "title": "El Shofar del Abuelo y el Milagro de Rivká",
           "videoUrl": "./video1.mp4",
           "thumbKey": "clavito"
-        },
-        {
-          "id": "v2",
-          "label": "Video número 2",
-          "title": "El Milagro de Rivká en Aram Naharáim",
-          "videoUrl": "./video2.mp4",
-          "thumbKey": "nardo_hero"
         }
       ]
     },
